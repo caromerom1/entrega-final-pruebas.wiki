@@ -41,3 +41,43 @@
 * El rendimiento se ve considerablemente afectado en imágenes grandes
 
 * Si la persona que trabaja con la herramienta, no conoce de JavaScript, puede llegar a afectar los resultados de las pruebas puesto que si este se deshabilita en el navegador, no será posible ejecutar las pruebas y este error no será muy fácil de resolver. Además, al ser configurado en JSON, puede que la persona tampoco conozca mucho del mismo.
+
+## Monkey-Cypress
+
+### Pros
+
+* Permite detectar con anterioridad los posibles errores que haya en la aplicación
+
+* Permite una cobertura de pruebas amplia
+
+* Permite una mayor eficiencia en el tiempo de desarrollo
+
+### Contras
+
+* Se pueden presentar falsos positivos
+
+* Tiempos de ejecución altos
+
+* Tiene dependencia a la interfaz de usuario
+
+* Complejidad de configuración es muy alta
+
+## RipPuppet
+
+### Pros
+
+* Fácil de usar
+
+* Captura información y genera reportes de esta
+
+* Las pruebas son automáticas ya que no se necesita definir ningún escenario de pruebas
+
+### Contras
+
+* No es fácil de configurar y hay que cambiar versiones de las dependencias para hacer que funcione
+
+* Consumo alto de recursos
+
+* Dependencia de Chromium y Firefox
+
+* Si el sitio web bloquea la ejecución de bots, es imposible usar esta herramienta
